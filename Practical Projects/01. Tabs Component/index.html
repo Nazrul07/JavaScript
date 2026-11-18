@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01 - Interactive Tabs Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Tab Navigation Buttons -->
+        <div class="tab-btn-container">
+            <button class="tab-btn active" data-id="steps">Steps</button>
+            <button class="tab-btn" data-id="history">History</button>
+            <button class="tab-btn" data-id="goal">Goal</button>
+        </div>
+
+        <!-- Tab Content Sections -->
+        <div class="tab-content-container">
+            <div class="content active" id="steps">
+                <h2>Step-by-Step Guide</h2>
+                <p>Here you will learn how to go from beginner to advanced step-by-step using practical projects.</p>
+            </div>
+            <div class="content" id="history">
+                <h2>Our History</h2>
+                <p>Founded with a vision to make web development education accessible and practical for everyone.</p>
+            </div>
+            <div class="content" id="goal">
+                <h2>Our Goal</h2>
+                <p>To empower thousands of developers worldwide to build real-world web apps with confidence.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
