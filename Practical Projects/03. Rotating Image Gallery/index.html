@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Rotating Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- 3D Perspective Gallery Container -->
+  <div class="gallery-container">
+    <div class="image-container">
+      <span style="--i: 1;">
+        <img src="https://picsum.photos/id/10/300/200" alt="Forest Landscape" />
+      </span>
+      <span style="--i: 2;">
+        <img src="https://picsum.photos/id/20/300/200" alt="Work Desk" />
+      </span>
+      <span style="--i: 3;">
+        <img src="https://picsum.photos/id/30/300/200" alt="Mug and Plant" />
+      </span>
+      <span style="--i: 4;">
+        <img src="https://picsum.photos/id/40/300/200" alt="Cat Portrait" />
+      </span>
+      <span style="--i: 5;">
+        <img src="https://picsum.photos/id/50/300/200" alt="Bird on Branch" />
+      </span>
+      <span style="--i: 6;">
+        <img src="https://picsum.photos/id/60/300/200" alt="Computer Setup" />
+      </span>
+      <span style="--i: 7;">
+        <img src="https://picsum.photos/id/70/300/200" alt="Tree Silhouette" />
+      </span>
+      <span style="--i: 8;">
+        <img src="https://picsum.photos/id/80/300/200" alt="Mountain View" />
+      </span>
+    </div>
+
+    <!-- Navigation Control Buttons -->
+    <div class="btn-container">
+      <button class="btn" id="prev">Prev</button>
+      <button class="btn" id="next">Next</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

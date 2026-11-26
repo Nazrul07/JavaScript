@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalStorage Todo App with Filtering</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="todo-card">
+    <header class="todo-header">
+      <h1>Task Manager</h1>
+      <p class="subtitle">Vanilla JS • LocalStorage Persistence • Filter State</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="todo-form" class="todo-form">
+      <input type="text" id="todo-input" class="todo-input" placeholder="What needs to be done?" autocomplete="off"
+        required />
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+
+    <!-- Filter Tabs -->
+    <div class="filter-group">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <!-- Dynamic Task List -->
+    <ul id="todo-list" class="todo-list">
+      <!-- Rendered dynamically by script.js -->
+    </ul>
+
+    <!-- Footer: Counter & Clear Action -->
+    <footer class="todo-footer">
+      <span id="items-left">0 items left</span>
+      <button id="clear-completed" class="btn-clear">Clear Completed</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
