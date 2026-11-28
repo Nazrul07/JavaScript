@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="quote-card">
+    <header class="card-header">
+      <h1>Daily Inspiration</h1>
+      <p class="subtitle">Fetch API • Async/Await • Loading & Error States</p>
+    </header>
+
+    <!-- Quote Display Area -->
+    <section class="quote-box" id="quote-box">
+      <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+      <blockquote id="quote-text" class="quote-text">
+        Loading your first quote...
+      </blockquote>
+      <p id="quote-author" class="quote-author"></p>
+    </section>
+
+    <!-- Error Banner (Hidden unless network/HTTP fails) -->
+    <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+    <!-- Action Controls -->
+    <footer class="card-actions">
+      <button id="copy-btn" class="btn btn-secondary" title="Copy quote">
+        Copy
+      </button>
+      <button id="new-quote-btn" class="btn btn-primary">
+        New Quote
+      </button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
