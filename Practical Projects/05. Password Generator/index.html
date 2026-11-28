@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="generator-card">
+    <header class="card-header">
+      <h1>Password Generator</h1>
+      <p class="subtitle">ASCII Codes • Random Selection • Clipboard API</p>
+    </header>
+
+    <!-- Password Output & Copy Bar -->
+    <div class="display-box">
+      <input type="text" id="password-output" class="password-output" placeholder="Click Generate..." readonly />
+      <button id="copy-btn" class="btn-copy" title="Copy to clipboard">Copy</button>
+    </div>
+
+    <!-- Validation / Status Feedback -->
+    <p id="status-msg" class="status-msg" aria-live="polite"></p>
+
+    <!-- Criteria Form -->
+    <form id="generator-form" class="criteria-form">
+      <!-- Length Slider -->
+      <div class="length-control">
+        <div class="length-header">
+          <label for="length-slider">Password Length</label>
+          <span id="length-value" class="length-badge">12</span>
+        </div>
+        <input type="range" id="length-slider" min="6" max="32" value="12" class="range-slider" />
+      </div>
+
+      <!-- Character Set Checkboxes -->
+      <div class="checkbox-group">
+        <label class="checkbox-row">
+          <input type="checkbox" id="include-uppercase" checked />
+          <span>Include Uppercase (A–Z)</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="include-lowercase" checked />
+          <span>Include Lowercase (a–z)</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="include-numbers" checked />
+          <span>Include Numbers (0–9)</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="include-symbols" />
+          <span>Include Symbols (!@#$...)</span>
+        </label>
+      </div>
+
+      <!-- Strength Indicator -->
+      <div class="strength-bar-row">
+        <span>Strength:</span>
+        <span id="strength-label" class="strength-label">Medium</span>
+      </div>
+
+      <button type="submit" class="btn-generate">Generate Password</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
