@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="finder-container">
+    <header class="app-header">
+      <h1>GitHub Profile Finder</h1>
+      <p class="subtitle">Dynamic REST API • Promise.all • 404 & Rate-Limit Guards</p>
+    </header>
+
+    <!-- Username Search Form -->
+    <form id="search-form" class="search-form">
+      <input type="text" id="username-input" class="search-input"
+        placeholder="Enter GitHub username (e.g., torvalds, gaearon)..." autocomplete="off" required />
+      <button type="submit" id="search-btn" class="btn-search">Search</button>
+    </form>
+
+    <!-- Feedback / Error Banner -->
+    <div id="status-banner" class="status-banner hidden" role="alert"></div>
+
+    <!-- Dynamic Profile Card Container -->
+    <section id="profile-container" class="profile-container hidden">
+      <!-- Injected dynamically by script.js -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
