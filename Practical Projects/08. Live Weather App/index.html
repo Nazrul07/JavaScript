@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="weather-app">
+    <header class="app-header">
+      <div class="title-row">
+        <h1>Live Weather</h1>
+        <button id="unit-toggle" class="btn-unit" type="button" title="Toggle °C / °F">
+          °C / km/h
+        </button>
+      </div>
+      <p class="subtitle">URLSearchParams • Two-Step Async Fetch • Unit State Toggle</p>
+    </header>
+
+    <!-- City Search Form -->
+    <form id="weather-form" class="search-form">
+      <input type="text" id="city-input" class="search-input" placeholder="Search city (e.g., Dhaka, Tokyo, London)..."
+        autocomplete="off" required />
+      <button type="submit" id="search-btn" class="btn-search">Check</button>
+    </form>
+
+    <!-- Loading / Error Status -->
+    <div id="status-banner" class="status-banner hidden" role="alert"></div>
+
+    <!-- Weather Result Card -->
+    <section id="weather-card" class="weather-card hidden">
+      <div class="location-row">
+        <div>
+          <h2 id="location-name" class="location-name"></h2>
+          <p id="condition-text" class="condition-text"></p>
+        </div>
+        <span id="condition-icon" class="condition-icon" aria-hidden="true"></span>
+      </div>
+
+      <div class="temp-display">
+        <span id="temp-value" class="temp-value"></span>
+        <span id="temp-unit" class="temp-unit"></span>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-box">
+          <span class="metric-label">Feels Like</span>
+          <span id="feels-like" class="metric-value"></span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Humidity</span>
+          <span id="humidity" class="metric-value"></span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Wind</span>
+          <span id="wind-speed" class="metric-value"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
