@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="game-container">
+    <header class="game-header">
+      <h1>Tic-Tac-Toe</h1>
+      <p class="subtitle">2D Matrix State • Coordinate Win-Check • Event Delegation</p>
+    </header>
+
+    <!-- Scoreboard -->
+    <section class="scoreboard">
+      <div class="score-box x-box">
+        <span class="score-label">Player X</span>
+        <span id="score-x" class="score-value">0</span>
+      </div>
+      <div class="score-box tie-box">
+        <span class="score-label">Ties</span>
+        <span id="score-ties" class="score-value">0</span>
+      </div>
+      <div class="score-box o-box">
+        <span class="score-label">Player O</span>
+        <span id="score-o" class="score-value">0</span>
+      </div>
+    </section>
+
+    <!-- Turn / Result Status -->
+    <div id="status-text" class="status-text">Player X's Turn</div>
+
+    <!-- 3x3 Board Matrix (Rendered by script.js) -->
+    <div id="board" class="board" role="grid" aria-label="Tic-Tac-Toe Board"></div>
+
+    <!-- Action Buttons -->
+    <footer class="controls">
+      <button id="reset-round-btn" class="btn btn-primary" type="button">
+        New Round
+      </button>
+      <button id="reset-scores-btn" class="btn btn-secondary" type="button">
+        Reset Scores
+      </button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
