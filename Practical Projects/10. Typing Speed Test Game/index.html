@@ -1,65 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Typing Speed Test Game</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <main class="typing-app">
-      <header class="app-header">
-        <h1>Typing Speed Test</h1>
-        <p class="subtitle">Interval Timers • Character Token Diffing • Live WPM</p>
-      </header>
 
-      <!-- Live Telemetry Bar -->
-      <section class="stats-bar">
-        <div class="stat-card">
-          <span class="stat-label">Time Left</span>
-          <span id="time-left" class="stat-value">60s</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">WPM</span>
-          <span id="wpm-value" class="stat-value accent">0</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">Accuracy</span>
-          <span id="accuracy-value" class="stat-value">100%</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">Mistakes</span>
-          <span id="mistakes-value" class="stat-value error-text">0</span>
-        </div>
-      </section>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Test Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-      <!-- Prompt Passage (Rendered as individual character <span> tokens) -->
-      <section id="passage-display" class="passage-display" aria-live="off"></section>
+<body>
+  <main class="typing-app">
+    <header class="app-header">
+      <h1>Typing Speed Test</h1>
+      <p class="subtitle">Interval Timers • Character Token Diffing • Live WPM</p>
+    </header>
 
-      <!-- Typing Input Box -->
-      <textarea
-        id="typing-input"
-        class="typing-input"
-        rows="3"
-        placeholder="Start typing the passage above to begin the 60-second timer..."
-        spellcheck="false"
-        autocomplete="off"
-      ></textarea>
+    <!-- Live Telemetry Bar -->
+    <section class="stats-bar">
+      <div class="stat-card">
+        <span class="stat-label">Time Left</span>
+        <span id="time-left" class="stat-value">60s</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">WPM</span>
+        <span id="wpm-value" class="stat-value accent">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Accuracy</span>
+        <span id="accuracy-value" class="stat-value">100%</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Mistakes</span>
+        <span id="mistakes-value" class="stat-value error-text">0</span>
+      </div>
+    </section>
 
-      <!-- Result Banner -->
-      <div id="result-banner" class="result-banner hidden"></div>
+    <!-- Prompt Passage (Rendered as individual character <span> tokens) -->
+    <section id="passage-display" class="passage-display" aria-live="off"></section>
 
-      <!-- Controls -->
-      <footer class="controls">
-        <button id="restart-btn" class="btn btn-secondary" type="button">
-          Retry Same Passage
-        </button>
-        <button id="new-passage-btn" class="btn btn-primary" type="button">
-          New Passage
-        </button>
-      </footer>
-    </main>
+    <!-- Typing Input Box -->
+    <textarea id="typing-input" class="typing-input" rows="3"
+      placeholder="Start typing the passage above to begin the 60-second timer..." spellcheck="false"
+      autocomplete="off"></textarea>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- Result Banner -->
+    <div id="result-banner" class="result-banner hidden"></div>
+
+    <!-- Controls -->
+    <footer class="controls">
+      <button id="restart-btn" class="btn btn-secondary" type="button">
+        Retry Same Passage
+      </button>
+      <button id="new-passage-btn" class="btn btn-primary" type="button">
+        New Passage
+      </button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
